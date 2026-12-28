@@ -1,0 +1,28 @@
+name: 使用反馈 / Product feedback
+description: 报告问题或分享使用体验 / Report a problem or share your experience
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这是公开 Issue。与订单、个人信息或授权码有关的问题请发邮件至 chance.w@qq.com。
+
+        This issue is public. For orders, personal information, or license keys, email chance.w@qq.com.
+  - type: input
+    id: product
+    attributes:
+      label: 产品 / Product
+      placeholder: OpenCGL-ClipKit
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 应用版本和系统 / App version and operating system
+      placeholder: 0.1.9 Preview 3, Ubuntu 24.04
+  - type: textarea
+    id: feedback
+    attributes:
+      label: 反馈内容 / Feedback
+      description: 如果遇到问题，请描述复现步骤、预期和实际结果。 / For a problem, include the steps and what you expected to happen.
+    validations:
+      required: true
