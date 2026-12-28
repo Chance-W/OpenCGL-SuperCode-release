@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f9f4">
-  <meta http-equiv="Content-Security-Policy" content="script-src 'sha256-x8Fwdoc031cR4q5/0B5QSmCh8VQ74T2nLRSnpCJLJL4='">
+  <meta http-equiv="Content-Security-Policy" content="script-src 'sha256-KcDwQfbQ/33nsIINCcaScT9wOlyd8d2gNhIPCgLGRp8='">
   <meta name="referrer" content="no-referrer">
   <meta name="description" content="Explore desktop tools and plugins, their features, pricing and system requirements.">
   <title>OpenCGL Desktop Tools and Plugins</title>
   <link rel="alternate" hreflang="zh" href="../index.html?lang=zh">
   <link rel="alternate" hreflang="en" href="index.html?lang=en">
   <link rel="stylesheet" href="../assets/site.css?v=22c031db7fac">
-  <script defer src="../assets/directory.js" integrity="sha256-x8Fwdoc031cR4q5/0B5QSmCh8VQ74T2nLRSnpCJLJL4="></script>
+  <script defer src="../assets/directory.js" integrity="sha256-KcDwQfbQ/33nsIINCcaScT9wOlyd8d2gNhIPCgLGRp8="></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -34,7 +34,7 @@
   </div>
   <div class="filters" hidden aria-label="Filter by category"><button type="button" data-category="" aria-pressed="true">All</button><button type="button" data-category="Productivity" aria-pressed="false">Productivity</button><button type="button" data-category="Device sharing" aria-pressed="false">Device sharing</button><button type="button" data-category="Transcription" aria-pressed="false">Transcription</button><button type="button" data-category="Video analysis" aria-pressed="false">Video analysis</button></div>
   <div class="cards"><article class="tool-card fern" id="clipkit" data-category="Productivity" data-search="opencgl-clipkit desktop app productivity clipboard history and screen capture find text and images you copied earlier, or capture a full page and annotate it. copy text, images, and files as you gather material for a document. search your local clipboard history, save favorites, and paste what you need into your work. macos windows linux find an earlier copy search by keyword or filter by content type, then double-click an item to use it again. capture a full page select an area and add arrows, text, or pixelation. for a long page, use scrolling capture to stitch the sections together. record part of your screen select the area you want to demonstrate, record your actions, and export the result as a gif or mp4.">
-      <a class="card-link" href="products/clipkit/index.html" aria-label="About OpenCGL-ClipKit">
+      <a class="card-link" data-product="clipkit" href="products/clipkit/index.html" aria-label="About OpenCGL-ClipKit">
         <div class="poster">
           <img loading="lazy" class="cover" src="../assets/covers/clipkit.webp" width="508" height="670" alt="">
           <span class="category">Productivity</span>
@@ -46,7 +46,7 @@
       </a>
       
     </article><article class="tool-card sky" id="desklink" data-category="Device sharing" data-search="opencgl-desklink desktop app device sharing one keyboard and mouse across computers move the pointer past the edge of one screen to use the same keyboard and mouse on the next computer. with a laptop beside a desktop, your keyboard can follow your pointer from one computer to the other. once paired, the computers can also share clipboard contents and transfer files. macos windows linux switch at the screen edge arrange the displays to match your desk. move the pointer across a shared edge to switch computers. copy between computers enable clipboard sharing on both computers. copy text on one, switch screens, and paste it on the other. switch workspaces keep separate device groups, connection settings, and trusted devices for home and the office.">
-      <a class="card-link" href="products/desklink/index.html" aria-label="About OpenCGL-DeskLink">
+      <a class="card-link" data-product="desklink" href="products/desklink/index.html" aria-label="About OpenCGL-DeskLink">
         <div class="poster">
           <img loading="lazy" class="cover" src="../assets/covers/desklink.webp" width="508" height="670" alt="">
           <span class="category">Device sharing</span>
@@ -58,7 +58,7 @@
       </a>
       
     </article><article class="tool-card apricot" id="voice" data-category="Transcription" data-search="opencgl-voicedraft desktop app transcription transcribe and review recordings locally turn interviews and meetings into text, listen back to individual segments, and export a document or subtitles. import a recording to create a timestamped transcript on your computer. click a passage to hear the original audio while you check a quote or a name. macos windows listen back to a segment each segment has a timestamp. playback pauses at the end of the segment so you can check the wording again. organize text by speaker enable speaker labeling to name speakers, merge duplicate labels, or assign a segment to a different speaker. export text and subtitles save the transcript as plain text or markdown, or export timed subtitles in srt format.">
-      <a class="card-link" href="products/voice/index.html" aria-label="About OpenCGL-VoiceDraft">
+      <a class="card-link" data-product="voice" href="products/voice/index.html" aria-label="About OpenCGL-VoiceDraft">
         <div class="poster">
           <img loading="lazy" class="cover" src="../assets/covers/voice.webp" width="508" height="670" alt="">
           <span class="category">Transcription</span>
@@ -70,7 +70,7 @@
       </a>
       
     </article><article class="tool-card stone" id="video" data-category="Video analysis" data-search="opencgl-video desktop app video analysis local video analysis and subtitle review track faces in the frame, extract subtitles or transcribe audio, and jump to the source footage for review. import a local video to inspect facial landmarks and track multiple faces across consecutive frames. align subtitles, transcripts, and review notes by timestamp to verify them against the footage. macos windows linux face detection and tracking inspect landmarks for multiple faces in a scene and select a tracked face to view its facial measurements. subtitles and audio transcription read embedded text subtitles, scan on-screen text, or transcribe the audio track into timestamped subtitles. timestamped review mark moments to revisit, add quotes, sources, and verification status, then export your review notes.">
-      <a class="card-link" href="products/video/index.html" aria-label="About OpenCGL-Video">
+      <a class="card-link" data-product="video" href="products/video/index.html" aria-label="About OpenCGL-Video">
         <div class="poster">
           <span class="monogram" aria-hidden="true">Vi</span>
           <span class="category">Video analysis</span>
@@ -82,7 +82,7 @@
       </a>
       
     </article><article class="tool-card sky" id="remote" data-category="Device sharing" data-search="opencgl-remote desktop app device sharing remote desktops, terminals, and file management open remote desktops, ssh terminals, and file transfer sessions from one workspace. group connections by device or purpose and switch between independent sessions. the workspace supports vnc, rdp, opencgl remote control, ssh, and file management over sftp, ftp, and smb. macos windows linux remote desktops connect to vnc, rdp, or opencgl hosts and switch between open remote sessions. ssh terminals and files open an ssh terminal, or browse and transfer files over sftp, ftp, and smb. connection management save frequently used connections in groups, and import or export connection settings.">
-      <a class="card-link" href="products/remote/index.html" aria-label="About OpenCGL-Remote">
+      <a class="card-link" data-product="remote" href="products/remote/index.html" aria-label="About OpenCGL-Remote">
         <div class="poster">
           <span class="monogram" aria-hidden="true">Re</span>
           <span class="category">Device sharing</span>
@@ -112,7 +112,7 @@
 </div>
 <section class="platform-block" id="platforms"><div class="wrap compatibility">
   <div><h2>Supported platforms</h2><p>Find tools for your operating system.</p></div>
-  <div class="systems"><div><h3>macOS</h3><p><a href="products/clipkit/index.html">OpenCGL-ClipKit</a> · <a href="products/desklink/index.html">OpenCGL-DeskLink</a> · <a href="products/voice/index.html">OpenCGL-VoiceDraft</a> · <a href="products/video/index.html">OpenCGL-Video</a> · <a href="products/remote/index.html">OpenCGL-Remote</a></p></div><div><h3>Windows</h3><p><a href="products/clipkit/index.html">OpenCGL-ClipKit</a> · <a href="products/desklink/index.html">OpenCGL-DeskLink</a> · <a href="products/voice/index.html">OpenCGL-VoiceDraft</a> · <a href="products/video/index.html">OpenCGL-Video</a> · <a href="products/remote/index.html">OpenCGL-Remote</a></p></div><div><h3>Linux</h3><p><a href="products/clipkit/index.html">OpenCGL-ClipKit</a> · <a href="products/desklink/index.html">OpenCGL-DeskLink</a> · <a href="products/video/index.html">OpenCGL-Video</a> · <a href="products/remote/index.html">OpenCGL-Remote</a></p></div></div>
+  <div class="systems"><div><h3>macOS</h3><p><a data-product="clipkit" href="products/clipkit/index.html">OpenCGL-ClipKit</a> · <a data-product="desklink" href="products/desklink/index.html">OpenCGL-DeskLink</a> · <a data-product="voice" href="products/voice/index.html">OpenCGL-VoiceDraft</a> · <a data-product="video" href="products/video/index.html">OpenCGL-Video</a> · <a data-product="remote" href="products/remote/index.html">OpenCGL-Remote</a></p></div><div><h3>Windows</h3><p><a data-product="clipkit" href="products/clipkit/index.html">OpenCGL-ClipKit</a> · <a data-product="desklink" href="products/desklink/index.html">OpenCGL-DeskLink</a> · <a data-product="voice" href="products/voice/index.html">OpenCGL-VoiceDraft</a> · <a data-product="video" href="products/video/index.html">OpenCGL-Video</a> · <a data-product="remote" href="products/remote/index.html">OpenCGL-Remote</a></p></div><div><h3>Linux</h3><p><a data-product="clipkit" href="products/clipkit/index.html">OpenCGL-ClipKit</a> · <a data-product="desklink" href="products/desklink/index.html">OpenCGL-DeskLink</a> · <a data-product="video" href="products/video/index.html">OpenCGL-Video</a> · <a data-product="remote" href="products/remote/index.html">OpenCGL-Remote</a></p></div></div>
 </div></section>
 </main>
   <footer><div class="wrap site-footer">

@@ -84,7 +84,7 @@ function element(tag, className = "", text = "") {
 
 async function readPublicJson(url) {
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 5000);
+  const timer = setTimeout(() => controller.abort(), 10000);
   try {
     const response = await fetch(url, {
       credentials: "omit", redirect: "error", signal: controller.signal,
@@ -163,11 +163,8 @@ function catalogProducts(catalog, locale) {
   return products;
 }
 
-function productURL(base, locale, slug) {
-  const prefix = locale === "en" ? "en/" : "";
-  const url = location.protocol === "file:"
-    ? new URL(prefix + "products/" + slug + "/", base)
-    : new URL("/tools/" + slug + "/", location.origin);
+function productURL(locale, slug) {
+  const url = new URL("/tools/" + slug + "/", location.origin);
   url.searchParams.set("lang", locale);
   return url;
 }
@@ -188,7 +185,7 @@ function catalogCard(product, base, locale, pricing) {
   card.dataset.category = product.category;
   card.dataset.search = product.search.toLocaleLowerCase();
   const link = element("a", "card-link");
-  link.href = productURL(base, locale, product.slug);
+  link.href = productURL(locale, product.slug);
   link.setAttribute("aria-label", locale === "en" ? "About " + product.name : "查看" + product.name + "介绍");
   const poster = element("div", "poster");
   if (product.cover) {
@@ -243,7 +240,7 @@ async function loadCatalog(section, filters, refresh) {
       for (const product of supported) {
         if (links.childNodes.length) links.append(" · ");
         const link = element("a", "", product.name);
-        link.href = productURL(base, locale, product.slug);
+        link.href = productURL(locale, product.slug);
         links.append(link);
       }
       const group = element("div");
@@ -267,5 +264,11 @@ const filters = document.querySelector(".filters");
 if (search && filters) {
   const refresh = bindDirectory(search, filters);
   const section = document.querySelector("[data-catalog-base]");
-  if (section) loadCatalog(section, filters, refresh);
+  if (section && location.protocol !== "file:") {
+    const locale = document.documentElement.lang === "en" ? "en" : "zh";
+    for (const link of document.querySelectorAll("a[data-product]")) {
+      link.href = productURL(locale, link.dataset.product);
+    }
+    loadCatalog(section, filters, refresh);
+  }
 }
