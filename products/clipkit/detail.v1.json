@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "slug": "clipkit",
+  "name": "OpenCGL-ClipKit",
+  "tagline": "剪贴板与屏幕采集",
+  "kind": "桌面工具",
+  "summary": "找回复制过的文字与图片，把一整页内容截下来，直接标注。",
+  "description": "写说明、整理素材时，先把内容复制下来。文字、图片和文件会保存在本机历史中，之后可以搜索、收藏，再粘贴到正在写的文档。",
+  "compatibility": "Mac 版需要 macOS 14 或更高版本。Windows 支持 Windows 10（1607 起）和 Windows 11。Linux 桌面版需要 X11 会话。",
+  "category": "效率工具",
+  "tone": "fern",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "features": [
+    [
+      "找回上一次复制",
+      "用关键词或内容类型缩小范围，双击一条历史记录即可再次使用。"
+    ],
+    [
+      "把一整页截下来",
+      "框选区域后可添加箭头、文字或马赛克，较长的页面可以滚动拼接。"
+    ],
+    [
+      "把片段录成动图",
+      "框选需要演示的部分，录制操作并导出 GIF 或 MP4。"
+    ]
+  ],
+  "steps": [
+    "在 Mac 按 ⇧⌘V，在 Windows 或 Linux 按 Ctrl+Shift+V，打开剪贴板历史。",
+    "输入关键词，或者按文字、图片和文件筛选。",
+    "双击条目粘贴。需要截取新的素材时按 F1，框选区域后进行标注。"
+  ],
+  "image": "covers/clipkit.webp",
+  "downloads": [
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/clipkit-v0.1.9-preview.3",
+      "label": "GitHub 预览版"
+    },
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/download/clipkit-v0.1.9-preview.3/opencgl-clipkit_0.1.9_amd64.deb",
+      "label": "Linux x64 (.deb)"
+    },
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/download/clipkit-v0.1.9-preview.3/OpenCGL-ClipKit-linux-x64.tar.gz",
+      "label": "Linux x64 (.tar.gz)"
+    }
+  ],
+  "release_message": ""
+}

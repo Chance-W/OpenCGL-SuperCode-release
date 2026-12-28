@@ -15,13 +15,14 @@
   const selected = valid(requested) ? requested
     : current === "en" ? "en"
     : valid(saved) ? saved : preferred;
+  const detailRoute = location.protocol !== "file:" && document.querySelector("[data-detail-base]");
 
   function destination(link, explicit) {
-    const url = new URL(link.href);
+    const url = new URL(detailRoute ? location.href : link.href);
     // The path always comes from a build-generated alternate, never a query parameter.
     if (url.protocol !== location.protocol || url.origin !== location.origin) return null;
     url.search = location.search;
-    if (explicit) url.searchParams.set("lang", link.dataset.locale);
+    if (explicit || detailRoute) url.searchParams.set("lang", link.dataset.locale);
     else url.searchParams.delete("lang");
     url.hash = location.hash;
     return url;
@@ -30,7 +31,7 @@
   if (selected !== current) {
     const alternate = links.find(link => link.dataset.locale === selected);
     const target = alternate && destination(alternate, valid(requested));
-    if (target && target.pathname !== location.pathname) {
+    if (target && (target.pathname !== location.pathname || (detailRoute && target.search !== location.search))) {
       location.replace(target.href);
       return;
     }
@@ -71,6 +72,30 @@
     });
   }
 })();
+
+"use strict";
+
+function element(tag, className = "", text = "") {
+  const node = document.createElement(tag);
+  node.className = className;
+  node.textContent = text;
+  return node;
+}
+
+async function readPublicJson(url) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 5000);
+  try {
+    const response = await fetch(url, {
+      credentials: "omit", redirect: "error", signal: controller.signal,
+    });
+    if (response.status === 404) return null;
+    if (!response.ok) throw new Error("Public catalog request failed");
+    return await response.json();
+  } finally {
+    clearTimeout(timer);
+  }
+}
 
 "use strict";
 
@@ -138,16 +163,11 @@ function catalogProducts(catalog, locale) {
   return products;
 }
 
-function element(tag, className = "", text = "") {
-  const node = document.createElement(tag);
-  node.className = className;
-  node.textContent = text;
-  return node;
-}
-
 function productURL(base, locale, slug) {
   const prefix = locale === "en" ? "en/" : "";
-  const url = new URL(prefix + "products/" + slug + "/", base);
+  const url = location.protocol === "file:"
+    ? new URL(prefix + "products/" + slug + "/", base)
+    : new URL("/tools/" + slug + "/", location.origin);
   url.searchParams.set("lang", locale);
   return url;
 }
@@ -198,14 +218,8 @@ function catalogCard(product, base, locale, pricing) {
 async function loadCatalog(section, filters, refresh) {
   const locale = document.documentElement.lang === "en" ? "en" : "zh";
   const base = section.dataset.catalogBase;
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 5000);
   try {
-    const response = await fetch(new URL("catalog.v1.json", base), {
-      credentials: "omit", redirect: "error", signal: controller.signal,
-    });
-    if (!response.ok) return;
-    const products = catalogProducts(await response.json(), locale);
+    const products = catalogProducts(await readPublicJson(new URL("catalog.v1.json", base)), locale);
     const cards = section.querySelector(".cards");
     const pricing = new Map([...cards.children].map(card => [card.id, card.querySelector(".card-pricing")]));
     const nextCards = products.map(product => catalogCard(product, base, locale, pricing.get(product.slug)?.cloneNode(true)));
@@ -244,9 +258,7 @@ async function loadCatalog(section, filters, refresh) {
       ? String(products.length) : products.length + " 款";
     refresh();
   } catch {
-    // The built-in catalog stays usable if the remote catalogue is unavailable.
-  } finally {
-    clearTimeout(timer);
+    // The built-in catalog stays usable if the remote catalog is unavailable.
   }
 }
 

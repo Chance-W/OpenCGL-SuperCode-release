@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "voice",
+  "name": "OpenCGL-VoiceDraft",
+  "tagline": "Transcribe and review recordings locally",
+  "kind": "Desktop app",
+  "summary": "Turn interviews and meetings into text, listen back to individual segments, and export a document or subtitles.",
+  "description": "Import a recording to create a timestamped transcript on your computer. Click a passage to hear the original audio while you check a quote or a name.",
+  "compatibility": "Available on macOS and Windows. The first transcription requires a model download. Audio is then decoded and transcribed on your computer. The Windows app uses WebView2.",
+  "category": "Transcription",
+  "tone": "apricot",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "features": [
+    [
+      "Listen back to a segment",
+      "Each segment has a timestamp. Playback pauses at the end of the segment so you can check the wording again."
+    ],
+    [
+      "Organize text by speaker",
+      "Enable speaker labeling to name speakers, merge duplicate labels, or assign a segment to a different speaker."
+    ],
+    [
+      "Export text and subtitles",
+      "Save the transcript as plain text or Markdown, or export timed subtitles in SRT format."
+    ]
+  ],
+  "steps": [
+    "Choose a recording. On first use, follow the prompt to download the transcription model.",
+    "For conversations with multiple speakers, you can enable speaker labeling. Once transcription finishes, listen back by segment to check names and terminology.",
+    "After editing, choose a document or subtitle format and export your work."
+  ],
+  "image": "covers/voice.webp",
+  "downloads": [
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/voice-v0.1.0-preview.2",
+      "label": "GitHub preview release"
+    },
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/download/voice-v0.1.0-preview.2/OpenCGL-VoiceDraft-Windows-x64-CPU.zip",
+      "label": "Windows x64 CPU (.zip)"
+    }
+  ],
+  "release_message": ""
+}

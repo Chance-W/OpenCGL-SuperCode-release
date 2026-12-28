@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "voice",
+  "name": "OpenCGL-声稿",
+  "tagline": "本地录音转写与校对",
+  "kind": "桌面工具",
+  "summary": "把访谈和会议录音转成文字，按段回听，整理成文稿或字幕。",
+  "description": "导入一段访谈或会议录音，在本机获得带时间戳的转写稿。校对时点一下段落就能回到原声，适合需要核实引用和人名的写作。",
+  "compatibility": "支持 macOS 和 Windows。首次转写需要下载模型，随后录音在本机解码和识别。Windows 版使用系统 WebView2。",
+  "category": "音频文字",
+  "tone": "apricot",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "features": [
+    [
+      "按段回听原声",
+      "每段都带时间戳，播放该段时会在段尾自动暂停，方便反复校对。"
+    ],
+    [
+      "按发言人整理",
+      "开启区分说话人后，可以给人物命名、合并重复的人物，或手动改派段落。"
+    ],
+    [
+      "导出文稿与字幕",
+      "按使用场景导出 TXT、Markdown 或带时间轴的 SRT 字幕。"
+    ]
+  ],
+  "steps": [
+    "选取一段录音，首次使用时按提示下载转写模型。",
+    "多人对话可开启区分说话人。转写后逐段回听，核对人名与术语。",
+    "完成编辑后，选择文稿或字幕格式导出。"
+  ],
+  "image": "covers/voice.webp",
+  "downloads": [
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/voice-v0.1.0-preview.2",
+      "label": "GitHub 预览版"
+    },
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/download/voice-v0.1.0-preview.2/OpenCGL-VoiceDraft-Windows-x64-CPU.zip",
+      "label": "Windows x64 CPU (.zip)"
+    }
+  ],
+  "release_message": ""
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "slug": "remote",
+  "name": "OpenCGL-Remote",
+  "tagline": "Remote desktops, terminals, and file management",
+  "kind": "Desktop app",
+  "summary": "Open remote desktops, SSH terminals, and file transfer sessions from one workspace.",
+  "description": "Group connections by device or purpose and switch between independent sessions. The workspace supports VNC, RDP, OpenCGL remote control, SSH, and file management over SFTP, FTP, and SMB.",
+  "compatibility": "Native desktop clients are available for macOS, Windows, and Linux. Enable the matching service on the target device before connecting via VNC, RDP, or SSH.",
+  "category": "Device sharing",
+  "tone": "sky",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "features": [
+    [
+      "Remote desktops",
+      "Connect to VNC, RDP, or OpenCGL hosts and switch between open remote sessions."
+    ],
+    [
+      "SSH terminals and files",
+      "Open an SSH terminal, or browse and transfer files over SFTP, FTP, and SMB."
+    ],
+    [
+      "Connection management",
+      "Save frequently used connections in groups, and import or export connection settings."
+    ]
+  ],
+  "steps": [
+    "Choose a protocol in Quick Connect and enter the target address and required sign-in details.",
+    "Open the remote desktop, terminal, or file session.",
+    "Save frequently used connections to the library."
+  ],
+  "image": null,
+  "downloads": [
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/remote-v0.3.0-preview.1",
+      "label": "GitHub preview release"
+    },
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/download/remote-v0.3.0-preview.1/OpenCGL-Remote-0.3.0-linux-x64.deb",
+      "label": "Linux x64 (.deb)"
+    }
+  ],
+  "release_message": ""
+}

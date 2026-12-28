@@ -104,6 +104,9 @@ footer .bar { min-height: 5rem; color: #536459; font-size: .9rem; }
 .detail-copy > p:not(.kicker) { max-width: 40em; margin: 1rem 0; color: var(--muted); }
 .detail-plate { display: grid; place-items: center; background: var(--plate); overflow: hidden; position: relative; min-height: 180px; }
 .detail-plate img { position: absolute; height: 108%; width: auto; max-width: 100%; object-fit: contain; mask-image: linear-gradient(90deg,transparent, black 10%, black 90%,transparent); }
+.detail-plate .app-screenshot { position: static; display: block; height: auto; width: calc(100% - 2rem); max-height: 24rem; mask-image: none; border-radius: 8px; }
+.detail-status { padding-block: 2.5rem; }
+.detail-status a { margin-top: .8rem; }
 .feature-section { margin-block: 2.8rem; }
 .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px,100%),1fr)); gap: 1rem 2rem; margin-top: 1.15rem; }
 .features > div { border-top: 2px solid #9db594; padding-top: .85rem; }

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "slug": "remote",
+  "name": "OpenCGL-Remote",
+  "tagline": "远程桌面、终端与文件管理",
+  "kind": "桌面工具",
+  "summary": "从同一个工作台打开远程桌面、SSH 终端和文件传输会话。",
+  "description": "按设备或用途整理连接，在独立会话之间切换。工作台支持 VNC、RDP、OpenCGL 远控、SSH，以及 SFTP、FTP 和 SMB 文件管理。",
+  "compatibility": "提供 macOS、Windows 和 Linux 的原生桌面客户端。使用 VNC、RDP 或 SSH 前，需要在目标设备上启用相应服务。",
+  "category": "设备互联",
+  "tone": "sky",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "features": [
+    [
+      "远程桌面",
+      "连接 VNC、RDP 或 OpenCGL 被控端，切换多个已打开的远程会话。"
+    ],
+    [
+      "SSH 终端与文件传输",
+      "用 SSH 打开终端，或通过 SFTP、FTP 和 SMB 浏览和传输文件。"
+    ],
+    [
+      "管理连接",
+      "按用途分组保存连接，导入或导出连接配置。"
+    ]
+  ],
+  "steps": [
+    "在快速连接中选择协议，填入目标地址和必要的登录信息。",
+    "打开远程桌面、终端或文件会话。",
+    "将常用连接保存到连接库，以便下次打开。"
+  ],
+  "image": null,
+  "downloads": [
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/remote-v0.3.0-preview.1",
+      "label": "GitHub 预览版"
+    },
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/download/remote-v0.3.0-preview.1/OpenCGL-Remote-0.3.0-linux-x64.deb",
+      "label": "Linux x64 (.deb)"
+    }
+  ],
+  "release_message": ""
+}

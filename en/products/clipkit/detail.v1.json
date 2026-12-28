@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "slug": "clipkit",
+  "name": "OpenCGL-ClipKit",
+  "tagline": "Clipboard history and screen capture",
+  "kind": "Desktop app",
+  "summary": "Find text and images you copied earlier, or capture a full page and annotate it.",
+  "description": "Copy text, images, and files as you gather material for a document. Search your local clipboard history, save favorites, and paste what you need into your work.",
+  "compatibility": "Requires macOS 14 or later, Windows 10 (version 1607 or later), or Windows 11. On Linux, an X11 desktop session is required.",
+  "category": "Productivity",
+  "tone": "fern",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "features": [
+    [
+      "Find an earlier copy",
+      "Search by keyword or filter by content type, then double-click an item to use it again."
+    ],
+    [
+      "Capture a full page",
+      "Select an area and add arrows, text, or pixelation. For a long page, use scrolling capture to stitch the sections together."
+    ],
+    [
+      "Record part of your screen",
+      "Select the area you want to demonstrate, record your actions, and export the result as a GIF or MP4."
+    ]
+  ],
+  "steps": [
+    "Press Shift+Command+V on macOS or Ctrl+Shift+V on Windows and Linux to open your clipboard history.",
+    "Enter a keyword or filter the list by text, images, or files.",
+    "Double-click an item to paste it. To take a new screenshot, press F1, select an area, and add your annotations."
+  ],
+  "image": "covers/clipkit.webp",
+  "downloads": [
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/clipkit-v0.1.9-preview.3",
+      "label": "GitHub preview release"
+    },
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/download/clipkit-v0.1.9-preview.3/opencgl-clipkit_0.1.9_amd64.deb",
+      "label": "Linux x64 (.deb)"
+    },
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/download/clipkit-v0.1.9-preview.3/OpenCGL-ClipKit-linux-x64.tar.gz",
+      "label": "Linux x64 (.tar.gz)"
+    }
+  ],
+  "release_message": ""
+}

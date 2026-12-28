@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "slug": "video",
+  "name": "OpenCGL-Video",
+  "tagline": "Local video analysis and subtitle review",
+  "kind": "Desktop app",
+  "summary": "Track faces in the frame, extract subtitles or transcribe audio, and jump to the source footage for review.",
+  "description": "Import a local video to inspect facial landmarks and track multiple faces across consecutive frames. Align subtitles, transcripts, and review notes by timestamp to verify them against the footage.",
+  "compatibility": "The macOS app requires macOS 14 or later. Windows and Linux have standalone desktop clients. Some analysis features require local models.",
+  "category": "Video analysis",
+  "tone": "stone",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "features": [
+    [
+      "Face detection and tracking",
+      "Inspect landmarks for multiple faces in a scene and select a tracked face to view its facial measurements."
+    ],
+    [
+      "Subtitles and audio transcription",
+      "Read embedded text subtitles, scan on-screen text, or transcribe the audio track into timestamped subtitles."
+    ],
+    [
+      "Timestamped review",
+      "Mark moments to revisit, add quotes, sources, and verification status, then export your review notes."
+    ]
+  ],
+  "steps": [
+    "Open the app and import or drag in a local video.",
+    "Show face outlines, select a tracked face, or extract subtitles as needed.",
+    "Select a timestamp to review the footage, then export your notes or subtitles."
+  ],
+  "image": "screenshots/video.jpg",
+  "downloads": [
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/video-v1.0.0-preview.1",
+      "label": "GitHub preview release"
+    },
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/download/video-v1.0.0-preview.1/OpenCGL-Video-macOS-arm64-Vision-preview.zip",
+      "label": "macOS ARM64 Vision (.zip)"
+    }
+  ],
+  "release_message": ""
+}

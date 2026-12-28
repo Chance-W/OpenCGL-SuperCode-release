@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "slug": "desklink",
+  "name": "OpenCGL-DeskLink",
+  "tagline": "跨电脑键鼠共享",
+  "kind": "桌面工具",
+  "summary": "把鼠标移到屏幕另一边，用同一套键鼠接着操作旁边的电脑。",
+  "description": "当笔记本和台式机摆在同一张桌上，键盘可以跟随鼠标切换设备。配对完成后，两台电脑也能共享剪贴板和传送文件。",
+  "compatibility": "macOS、Windows 和 Linux Xorg 都可担任主控或被控。Linux Wayland 会话支持加密文件收发，键鼠共享需要 Xorg。",
+  "category": "设备互联",
+  "tone": "sky",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "features": [
+    [
+      "从屏幕边缘切换",
+      "按照桌面上的真实摆放位置排列显示器，将指针移过相接的边缘即可换机。"
+    ],
+    [
+      "在电脑之间复制",
+      "两端启用剪贴板共享后，在一台电脑复制文字，切到另一台继续粘贴。"
+    ],
+    [
+      "切换工作地点",
+      "为家里与办公室分别保存设备分组、连接设置和信任关系。"
+    ]
+  ],
+  "steps": [
+    "在两台电脑上打开应用，分别选择主控与被控角色。",
+    "在同一局域网发现对方，核对两端的六位配对码后确认连接。",
+    "在主控面板拖动两台显示器的位置，保存布局后从相接边缘移过鼠标。"
+  ],
+  "image": "covers/desklink.webp",
+  "downloads": [
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/desklink-v0.5.45-preview.2",
+      "label": "GitHub 预览版"
+    },
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/download/desklink-v0.5.45-preview.2/OpenCGL-DeskLink-Linux-0.5.45_amd64.deb",
+      "label": "Linux x64 (.deb)"
+    },
+    {
+      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/download/desklink-v0.5.45-preview.2/OpenCGL-DeskLink-Linux-x86_64.tar.gz",
+      "label": "Linux x64 (.tar.gz)"
+    }
+  ],
+  "release_message": ""
+}
