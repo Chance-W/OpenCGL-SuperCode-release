@@ -3,7 +3,7 @@
   "slug": "video",
   "name": "OpenCGL-Video",
   "category": "Video analysis",
-  "compatibility": "The macOS app requires macOS 14 or later. Windows and Linux have standalone desktop clients. Some analysis features require local models.",
+  "compatibility": "The public Vision preview ZIP requires an Apple silicon Mac running macOS 14 or later. It uses the system Apple Vision framework for face analysis and includes a Whisper model for local audio transcription. The project also has desktop clients for Windows and Linux.",
   "description": "Import a local video to inspect facial landmarks and track multiple faces across consecutive frames. Align subtitles, transcripts, and review notes by timestamp to verify them against the footage.",
   "kind": "Desktop app",
   "summary": "Track faces in the frame, extract subtitles or transcribe audio, and jump to the source footage for review.",
@@ -17,21 +17,22 @@
   "features": [
     [
       "Face detection and tracking",
-      "Inspect landmarks for multiple faces in a scene and select a tracked face to view its facial measurements."
+      "Turn on face boxes and select a numbered target to inspect its landmarks and measurements. Track numbers apply to a continuous shot. Check the target again after a cut or occlusion."
     ],
     [
-      "Subtitles and audio transcription",
-      "Read embedded text subtitles, scan on-screen text, or transcribe the audio track into timestamped subtitles."
+      "Subtitle extraction and audio transcription",
+      "Extract embedded text tracks, scan subtitles burned into the image, or use the bundled Whisper model to transcribe the first audio track."
     ],
     [
       "Timestamped review",
-      "Mark moments to revisit, add quotes, sources, and verification status, then export your review notes."
+      "Select a subtitle or note timestamp to return to the footage and check the quote, source, and review status. Export review notes as JSON."
     ]
   ],
   "steps": [
-    "Open the app and import or drag in a local video.",
-    "Show face outlines, select a tracked face, or extract subtitles as needed.",
-    "Select a timestamp to review the footage, then export your notes or subtitles."
+    "On a supported Mac, extract the Vision preview ZIP and open OpenCGL Video.app. The Help button in the upper right opens the in-app guide.",
+    "Import a video or drag a local file into the window. An H.264 MP4 is a good first test. Turn on face boxes and use the tracking target selector to switch between people.",
+    "In Multilingual Subtitles, choose the task that fits your footage. Extract an embedded text track, scan burned-in subtitles, or transcribe the file audio to generate subtitles from speech.",
+    "Click a subtitle timestamp to review the clip. Export SRT before switching subtitle tasks or quitting, and export review notes separately as JSON."
   ],
   "image": "screenshots/video.jpg",
   "downloads": [

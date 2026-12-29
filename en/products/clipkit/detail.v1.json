@@ -3,7 +3,7 @@
   "slug": "clipkit",
   "name": "OpenCGL-ClipKit",
   "category": "Productivity",
-  "compatibility": "Requires macOS 14 or later, Windows 10 (version 1607 or later), or Windows 11. On Linux, an X11 desktop session is required.",
+  "compatibility": "Requires macOS 14 or later, Windows 10 (version 1607 or later), or Windows 11. The Linux preview requires X11. Select an Xorg session at login if needed. Screen recording, video thumbnails, and pinned media on Linux use the system FFmpeg.",
   "description": "Copy text, images, and files as you gather material for a document. Search your local clipboard history, save favorites, and paste what you need into your work.",
   "kind": "Desktop app",
   "summary": "Find text and images you copied earlier, or capture a full page and annotate it.",
@@ -29,9 +29,10 @@
     ]
   ],
   "steps": [
-    "Press Shift+Command+V on macOS or Ctrl+Shift+V on Windows and Linux to open your clipboard history.",
-    "Enter a keyword or filter the list by text, images, or files.",
-    "Double-click an item to paste it. To take a new screenshot, press F1, select an area, and add your annotations."
+    "Install the Linux x64 preview. On Debian or Ubuntu, run sudo apt install ./your-downloaded-file.deb from the download folder, then open ClipKit from the app menu. For the portable archive, extract it and run ./OpenCGL-ClipKit, or run bash install-upgrade.sh to install for your user.",
+    "Press Shift+Command+V on Mac or Ctrl+Shift+V on Windows or Linux to open clipboard history. Search by keyword or filter by text, image, or file.",
+    "Double-click an entry to reuse it. To take a screenshot, press F1, select and annotate an area, then double-click the selection or press Enter to copy it.",
+    "Before upgrading on Linux, quit the old version from the tray. Your history, favorites, and settings are retained. Check Settings → About to confirm the running version."
   ],
   "image": "covers/clipkit.webp",
   "downloads": [

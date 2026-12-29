@@ -3,7 +3,7 @@
   "slug": "voice",
   "name": "OpenCGL-VoiceDraft",
   "category": "Transcription",
-  "compatibility": "Available on macOS and Windows. The first transcription requires a model download. Audio is then decoded and transcribed on your computer. The Windows app uses WebView2.",
+  "compatibility": "Supports macOS and Windows. The public Windows x64 CPU preview transcribes on the CPU and uses the system WebView2 runtime. The first transcription requires an internet connection to download the model. After that, recordings are decoded and transcribed locally.",
   "description": "Import a recording to create a timestamped transcript on your computer. Click a passage to hear the original audio while you check a quote or a name.",
   "kind": "Desktop app",
   "summary": "Turn interviews and meetings into text, listen back to individual segments, and export a document or subtitles.",
@@ -28,9 +28,10 @@
     ]
   ],
   "steps": [
-    "Choose a recording. On first use, follow the prompt to download the transcription model.",
-    "For conversations with multiple speakers, you can enable speaker labeling. Once transcription finishes, listen back by segment to check names and terminology.",
-    "After editing, choose a document or subtitle format and export your work."
+    "Download the Windows x64 CPU preview ZIP, extract the whole archive, and run VoiceTranscriber.exe from the extracted folder. Keep the bundled transcription components alongside it.",
+    "Import a recording such as WAV, MP3, or M4A and follow the prompt to download the transcription model. Pro users can enable speaker separation for recordings with multiple speakers. Its model is downloaded separately the first time you use it.",
+    "Use the play button beside a passage to hear that segment, or click its timestamp to play continuously from there. Correct names and terminology, and reassign passages to the right speaker as needed.",
+    "Export TXT or Markdown for a transcript, or SRT for video editors and subtitle tools."
   ],
   "image": "covers/voice.webp",
   "downloads": [

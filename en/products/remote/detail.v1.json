@@ -3,7 +3,7 @@
   "slug": "remote",
   "name": "OpenCGL-Remote",
   "category": "Device sharing",
-  "compatibility": "Native desktop clients are available for macOS, Windows, and Linux. Enable the matching service on the target device before connecting via VNC, RDP, or SSH.",
+  "compatibility": "Native desktop clients are available for macOS, Windows, and Linux. The current public Linux x64 preview is a .deb package. Before connecting via VNC, RDP, or SSH, enable the matching service on the target computer and make sure you have access.",
   "description": "Group connections by device or purpose and switch between independent sessions. The workspace supports VNC, RDP, OpenCGL remote control, SSH, and file management over SFTP, FTP, and SMB.",
   "kind": "Desktop app",
   "summary": "Open remote desktops, SSH terminals, and file transfer sessions from one workspace.",
@@ -29,9 +29,10 @@
     ]
   ],
   "steps": [
-    "Choose a protocol in Quick Connect and enter the target address and required sign-in details.",
-    "Open the remote desktop, terminal, or file session.",
-    "Save frequently used connections to the library."
+    "On Debian or Ubuntu, run sudo apt install ./your-downloaded-file.deb from the download folder, then launch OpenCGL Remote from the app menu.",
+    "Choose a protocol for your task. Use RDP or VNC for a remote desktop if that service is enabled on the target, SSH for a terminal, or SFTP or SMB for file management.",
+    "In Quick Connect, enter the hostname or IP address, port, and account. On the first SSH or SFTP connection, verify the displayed SSH host fingerprint with the target computer's administrator.",
+    "Save frequently used connections to the connection library and group them by purpose. Set a master password in the credential vault before saving passwords."
   ],
   "image": null,
   "downloads": [

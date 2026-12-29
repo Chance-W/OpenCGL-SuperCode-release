@@ -3,7 +3,7 @@
   "slug": "clipkit",
   "name": "OpenCGL-ClipKit",
   "category": "效率工具",
-  "compatibility": "Mac 版需要 macOS 14 或更高版本。Windows 支持 Windows 10（1607 起）和 Windows 11。Linux 桌面版需要 X11 会话。",
+  "compatibility": "Mac 版需要 macOS 14 或更高版本。Windows 支持 Windows 10（1607 起）和 Windows 11。Linux 预览版需要 X11，会话可在登录时切换为 Xorg。Linux 的录屏、视频缩略图和媒体贴图使用系统 FFmpeg。",
   "description": "写说明、整理素材时，先把内容复制下来。文字、图片和文件会保存在本机历史中，之后可以搜索、收藏，再粘贴到正在写的文档。",
   "kind": "桌面工具",
   "summary": "找回复制过的文字与图片，把一整页内容截下来，直接标注。",
@@ -29,9 +29,10 @@
     ]
   ],
   "steps": [
-    "在 Mac 按 ⇧⌘V，在 Windows 或 Linux 按 Ctrl+Shift+V，打开剪贴板历史。",
-    "输入关键词，或者按文字、图片和文件筛选。",
-    "双击条目粘贴。需要截取新的素材时按 F1，框选区域后进行标注。"
+    "安装 Linux x64 预览版。Debian 或 Ubuntu 可在下载目录用 sudo apt install ./实际下载的文件名.deb 安装，再从应用菜单打开。便携包解压后可双击或运行 ./OpenCGL-ClipKit，也可运行 bash install-upgrade.sh 安装到当前用户。",
+    "Mac 按 ⇧⌘V，Windows 或 Linux 按 Ctrl+Shift+V 打开历史面板。输入关键词，或按文字、图片和文件筛选。",
+    "双击条目复用内容。需要截图时按 F1，框选并标注，双击选区或按 Enter 复制。",
+    "升级 Linux 版前先从托盘退出旧版。历史记录、收藏和设置会保留。可在「设置 → 关于」确认当前版本。"
   ],
   "image": "covers/clipkit.webp",
   "downloads": [

@@ -3,7 +3,7 @@
   "slug": "desklink",
   "name": "OpenCGL-DeskLink",
   "category": "Device sharing",
-  "compatibility": "macOS, Windows, and Linux with Xorg can each control another computer or be controlled. Linux with Wayland supports encrypted file transfers. Keyboard and mouse sharing on Linux requires Xorg.",
+  "compatibility": "macOS, Windows, and Linux with Xorg can each control another computer or be controlled. Linux requires glibc 2.35 or later. Wayland supports encrypted file transfers. Keyboard and mouse sharing on Linux requires an unlocked Xorg session. On macOS, grant Accessibility permission and follow the Input Monitoring prompt on the controlling computer.",
   "description": "With a laptop beside a desktop, your keyboard can follow your pointer from one computer to the other. Once paired, the computers can also share clipboard contents and transfer files.",
   "kind": "Desktop app",
   "summary": "Move the pointer past the edge of one screen to use the same keyboard and mouse on the next computer.",
@@ -29,9 +29,10 @@
     ]
   ],
   "steps": [
-    "Open the app on both computers. Choose which computer will share its keyboard and mouse and which will receive input.",
-    "Find the other computer on the same local network and check that both screens show the same six-digit pairing code before confirming.",
-    "On the controlling computer, drag the displays into position and save the layout. Move the pointer across their shared edge."
+    "Install and open DeskLink on the computers you want to connect. On Debian or Ubuntu for Linux x64, install the .deb and open the app from the app menu. You can also extract the portable archive and run ./install.sh to install for your user.",
+    "Join the same local network. In Keyboard and Mouse Sharing, save one computer as the controller and the other as the controlled device. Put the controlled device in pairing mode and start discovery on the controller.",
+    "Confirm that both computers show the same six-digit code. Once paired, save the display layout on the controller and move the pointer across the shared edge.",
+    "Enable text clipboard sharing on both computers to copy text between them. If discovery fails, check which network adapter each computer is using, then open the connection and permissions diagnostics."
   ],
   "image": "covers/desklink.webp",
   "downloads": [

@@ -3,7 +3,7 @@
   "slug": "remote",
   "name": "OpenCGL-Remote",
   "category": "设备互联",
-  "compatibility": "提供 macOS、Windows 和 Linux 的原生桌面客户端。使用 VNC、RDP 或 SSH 前，需要在目标设备上启用相应服务。",
+  "compatibility": "提供 macOS、Windows 和 Linux 原生桌面客户端。官网当前的 Linux x64 预览提供 .deb 安装包。连接 VNC、RDP 或 SSH 前，需要在目标电脑启用相应服务，并具备访问权限。",
   "description": "按设备或用途整理连接，在独立会话之间切换。工作台支持 VNC、RDP、OpenCGL 远控、SSH，以及 SFTP、FTP 和 SMB 文件管理。",
   "kind": "桌面工具",
   "summary": "从同一个工作台打开远程桌面、SSH 终端和文件传输会话。",
@@ -29,9 +29,10 @@
     ]
   ],
   "steps": [
-    "在快速连接中选择协议，填入目标地址和必要的登录信息。",
-    "打开远程桌面、终端或文件会话。",
-    "将常用连接保存到连接库，以便下次打开。"
+    "在 Debian 或 Ubuntu 的下载目录运行 sudo apt install ./实际下载的文件名.deb 安装 Linux x64 预览，再从应用菜单启动 OpenCGL Remote。",
+    "按任务选择协议。打开远程桌面用目标电脑已启用的 RDP 或 VNC，打开终端用 SSH，管理文件可选 SFTP 或 SMB。",
+    "在「快速连接」输入目标主机名或 IP、端口和账号。首次连接 SSH 或 SFTP 时，向目标设备的管理员核对界面显示的 SSH 主机指纹。",
+    "将常用连接保存到「连接库」并分组。需要保存密码时，在「凭据库」设置主密码后再保存。"
   ],
   "image": null,
   "downloads": [

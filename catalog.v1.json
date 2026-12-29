@@ -61,7 +61,7 @@
           "Linux"
         ],
         "tone": "stone",
-        "search": "opencgl-video 桌面工具 视频分析 本地视频分析与字幕复核 跟踪同框人脸、提取字幕或转写音轨，按时间定位原片复核。 导入本地视频后查看人脸关键点和连续画面中的多人轨迹。将字幕、转写和人工复核标记按时间对齐，方便回到原片核对。 macos windows linux 人脸检测与跟踪 在同一段画面中查看多张人脸的关键点，选择一个跟踪目标查看其面部指标。 提取字幕与转写音轨 读取内嵌文本字幕、识别画面文字，或将文件音轨转成带时间戳的字幕。 按时间复核 标记需要回看的片段，补充原话、对照来源和核实状态，并导出复核记录。",
+        "search": "opencgl-video 桌面工具 视频分析 本地视频分析与字幕复核 跟踪同框人脸、提取字幕或转写音轨，按时间定位原片复核。 导入本地视频后查看人脸关键点和连续画面中的多人轨迹。将字幕、转写和人工复核标记按时间对齐，方便回到原片核对。 macos windows linux 人脸检测与跟踪 开启人脸框，按编号选择跟踪目标，查看其关键点和面部指标。编号用于当前连续镜头，切镜或遮挡后请重新核对目标。 提取字幕与转写音轨 可读取内嵌文本轨、扫描烧录在画面里的字幕，或用随包的 whisper 模型把视频第一条音轨转为字幕。 按时间复核 点击字幕或复核记录的时间戳回到原片，核对原话、来源和状态。复核记录可导出为 json。",
         "cover": false,
         "icon": false
       },
@@ -142,7 +142,7 @@
           "Linux"
         ],
         "tone": "stone",
-        "search": "opencgl-video desktop app video analysis local video analysis and subtitle review track faces in the frame, extract subtitles or transcribe audio, and jump to the source footage for review. import a local video to inspect facial landmarks and track multiple faces across consecutive frames. align subtitles, transcripts, and review notes by timestamp to verify them against the footage. macos windows linux face detection and tracking inspect landmarks for multiple faces in a scene and select a tracked face to view its facial measurements. subtitles and audio transcription read embedded text subtitles, scan on-screen text, or transcribe the audio track into timestamped subtitles. timestamped review mark moments to revisit, add quotes, sources, and verification status, then export your review notes.",
+        "search": "opencgl-video desktop app video analysis local video analysis and subtitle review track faces in the frame, extract subtitles or transcribe audio, and jump to the source footage for review. import a local video to inspect facial landmarks and track multiple faces across consecutive frames. align subtitles, transcripts, and review notes by timestamp to verify them against the footage. macos windows linux face detection and tracking turn on face boxes and select a numbered target to inspect its landmarks and measurements. track numbers apply to a continuous shot. check the target again after a cut or occlusion. subtitle extraction and audio transcription extract embedded text tracks, scan subtitles burned into the image, or use the bundled whisper model to transcribe the first audio track. timestamped review select a subtitle or note timestamp to return to the footage and check the quote, source, and review status. export review notes as json.",
         "cover": false,
         "icon": false
       },
