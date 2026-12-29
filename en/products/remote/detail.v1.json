@@ -44,5 +44,9 @@
       "label": "Linux x64 (.deb)"
     }
   ],
-  "release_message": ""
+  "release_message": "",
+  "backup_download": {
+    "url": "https://pan.baidu.com/s/5zBEM1QYmNVfON8Trt3uHMQ",
+    "label": "Backup downloads on Baidu Netdisk"
+  }
 }
