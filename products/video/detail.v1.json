@@ -37,10 +37,6 @@
   "image": "screenshots/video.jpg",
   "downloads": [
     {
-      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/video-v1.0.0-preview.1",
-      "label": "GitHub 预览版"
-    },
-    {
       "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/download/video-v1.0.0-preview.1/OpenCGL-Video-macOS-arm64-Vision-preview.zip",
       "label": "macOS ARM64 Vision (.zip)"
     }

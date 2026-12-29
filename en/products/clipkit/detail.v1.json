@@ -37,10 +37,6 @@
   "image": "screenshots/clipkit.jpg",
   "downloads": [
     {
-      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/clipkit-v0.1.9-preview.3",
-      "label": "GitHub preview release"
-    },
-    {
       "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/download/clipkit-v0.1.9-preview.3/opencgl-clipkit_0.1.9_amd64.deb",
       "label": "Linux x64 (.deb)"
     },

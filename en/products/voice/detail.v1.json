@@ -36,10 +36,6 @@
   "image": "screenshots/voice.jpg",
   "downloads": [
     {
-      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/voice-v0.1.0-preview.2",
-      "label": "GitHub preview release"
-    },
-    {
       "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/download/voice-v0.1.0-preview.2/OpenCGL-VoiceDraft-Windows-x64-CPU.zip",
       "label": "Windows x64 CPU (.zip)"
     }

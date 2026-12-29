@@ -37,10 +37,6 @@
   "image": "screenshots/desklink.jpg",
   "downloads": [
     {
-      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/desklink-v0.5.45-preview.2",
-      "label": "GitHub 预览版"
-    },
-    {
       "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/download/desklink-v0.5.45-preview.2/OpenCGL-DeskLink-Linux-0.5.45_amd64.deb",
       "label": "Linux x64 (.deb)"
     },

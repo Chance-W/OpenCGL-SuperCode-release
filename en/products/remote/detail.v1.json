@@ -37,10 +37,6 @@
   "image": "screenshots/remote.jpg",
   "downloads": [
     {
-      "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/remote-v0.3.0-preview.1",
-      "label": "GitHub preview release"
-    },
-    {
       "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/download/remote-v0.3.0-preview.1/OpenCGL-Remote-0.3.0-linux-x64.deb",
       "label": "Linux x64 (.deb)"
     }
