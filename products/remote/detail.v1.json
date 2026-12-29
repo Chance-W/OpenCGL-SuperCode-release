@@ -34,7 +34,7 @@
     "在「快速连接」输入目标主机名或 IP、端口和账号。首次连接 SSH 或 SFTP 时，向目标设备的管理员核对界面显示的 SSH 主机指纹。",
     "将常用连接保存到「连接库」并分组。需要保存密码时，在「凭据库」设置主密码后再保存。"
   ],
-  "image": null,
+  "image": "screenshots/remote.jpg",
   "downloads": [
     {
       "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/remote-v0.3.0-preview.1",

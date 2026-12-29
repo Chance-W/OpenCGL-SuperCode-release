@@ -33,7 +33,7 @@
     "Use the play button beside a passage to hear that segment, or click its timestamp to play continuously from there. Correct names and terminology, and reassign passages to the right speaker as needed.",
     "Export TXT or Markdown for a transcript, or SRT for video editors and subtitle tools."
   ],
-  "image": "covers/voice.webp",
+  "image": "screenshots/voice.jpg",
   "downloads": [
     {
       "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/voice-v0.1.0-preview.2",

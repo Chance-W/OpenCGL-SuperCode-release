@@ -34,7 +34,7 @@
     "Confirm that both computers show the same six-digit code. Once paired, save the display layout on the controller and move the pointer across the shared edge.",
     "Enable text clipboard sharing on both computers to copy text between them. If discovery fails, check which network adapter each computer is using, then open the connection and permissions diagnostics."
   ],
-  "image": "covers/desklink.webp",
+  "image": "screenshots/desklink.jpg",
   "downloads": [
     {
       "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/desklink-v0.5.45-preview.2",

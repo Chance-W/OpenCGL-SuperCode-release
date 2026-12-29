@@ -34,7 +34,7 @@
     "In Quick Connect, enter the hostname or IP address, port, and account. On the first SSH or SFTP connection, verify the displayed SSH host fingerprint with the target computer's administrator.",
     "Save frequently used connections to the connection library and group them by purpose. Set a master password in the credential vault before saving passwords."
   ],
-  "image": null,
+  "image": "screenshots/remote.jpg",
   "downloads": [
     {
       "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/remote-v0.3.0-preview.1",

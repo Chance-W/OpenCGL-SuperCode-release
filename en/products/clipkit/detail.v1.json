@@ -34,7 +34,7 @@
     "Double-click an entry to reuse it. To take a screenshot, press F1, select and annotate an area, then double-click the selection or press Enter to copy it.",
     "Before upgrading on Linux, quit the old version from the tray. Your history, favorites, and settings are retained. Check Settings → About to confirm the running version."
   ],
-  "image": "covers/clipkit.webp",
+  "image": "screenshots/clipkit.jpg",
   "downloads": [
     {
       "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/clipkit-v0.1.9-preview.3",

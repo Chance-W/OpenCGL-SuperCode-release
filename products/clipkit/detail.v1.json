@@ -34,7 +34,7 @@
     "双击条目复用内容。需要截图时按 F1，框选并标注，双击选区或按 Enter 复制。",
     "升级 Linux 版前先从托盘退出旧版。历史记录、收藏和设置会保留。可在「设置 → 关于」确认当前版本。"
   ],
-  "image": "covers/clipkit.webp",
+  "image": "screenshots/clipkit.jpg",
   "downloads": [
     {
       "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/clipkit-v0.1.9-preview.3",

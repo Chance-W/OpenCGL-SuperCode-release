@@ -33,7 +33,7 @@
     "转写完成后，点段落左侧的播放按钮回听该段，或点击时间戳从该处连续播放。校对人名和术语，必要时手动调整该段归属的发言人。",
     "导出 TXT 或 Markdown 保存文稿，或导出 SRT 供视频编辑和字幕工具使用。"
   ],
-  "image": "covers/voice.webp",
+  "image": "screenshots/voice.jpg",
   "downloads": [
     {
       "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/voice-v0.1.0-preview.2",

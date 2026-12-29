@@ -34,7 +34,7 @@
     "核对两端显示的六位配对码。配对后，在主控面板保存显示器布局，把指针移过相接边缘。",
     "要共享文字，在两端开启「共享文本剪贴板」。找不到设备时，先核对两端所用网卡，并用面板的「检查连接与权限」查看诊断。"
   ],
-  "image": "covers/desklink.webp",
+  "image": "screenshots/desklink.jpg",
   "downloads": [
     {
       "url": "https://github.com/Chance-W/OpenCGL-SuperCode-release/releases/tag/desklink-v0.5.45-preview.2",
