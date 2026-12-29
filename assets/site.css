@@ -105,6 +105,8 @@ footer .bar { min-height: 5rem; color: #536459; font-size: .9rem; }
 .detail-plate { display: grid; place-items: center; background: var(--plate); overflow: hidden; position: relative; min-height: 180px; }
 .detail-plate img { position: absolute; height: 108%; width: auto; max-width: 100%; object-fit: contain; mask-image: linear-gradient(90deg,transparent, black 10%, black 90%,transparent); }
 .detail-plate .app-screenshot { position: static; display: block; height: auto; width: calc(100% - 2rem); max-height: 24rem; mask-image: none; border-radius: 8px; }
+.screenshot-preview { display: grid; justify-items: center; gap: .55rem; width: calc(100% - 2rem); margin: 1rem 0; text-align: center; font-weight: 650; text-decoration: underline; text-underline-offset: .2em; }
+.detail-plate .screenshot-preview .app-screenshot { width: 100%; }
 .detail-status { padding-block: 2.5rem; }
 .detail-status a { margin-top: .8rem; }
 .feature-section { margin-block: 2.8rem; }
@@ -171,6 +173,7 @@ footer .bar { min-height: 5rem; color: #536459; font-size: .9rem; }
   .systems p { margin: 0; }
   .detail-hero, .guide-grid { grid-template-columns: 1fr; }
   .detail-plate { height: 190px; }
+  .detail-plate.with-screenshot { height: auto; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
 
